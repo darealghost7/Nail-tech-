@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nail Tech</title>
+    <style>
+        /* Simple Brown Color Theme */
+        :root {
+            --brown: #8b451382;       /* Main brown color */
+            --light-brown: #D2B48C; /* Light brown accent */
+            --cream: #FFF8DC;       /* Cream background */
+        }
+        
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('img2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        /* Simple Navbar */
+        nav {
+            background-color: var(--cream);
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--brown);
+        }
+        
+        .logo span {
+            color: var(--light-brown);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .nav-links a {
+            color: var(--brown);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 3px;
+        }
+        
+        .nav-links a:hover {
+            background-color: var(--light-brown);
+            color: white;
+        }
+        
+        .book-btn {
+            background-color: var(--brown);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+        
+        .book-btn:hover {
+            background-color: var(--light-brown);
+        }
+        
+        /* Mobile Menu - Simple Toggle */
+        .menu-btn {
+            display: none;
+            cursor: pointer;
+            font-size: 24px;
+            color: var(--brown);
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                right: 0;
+                background-color: var(--cream);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.177);
+            }
+            
+            .nav-links.show {
+                display: flex;
+            }
+            
+            .menu-btn {
+                display: block;
+            }
+        }
+
+        .wel {
+            background-color: rgba(99, 48, 12, 0.897); /* Semi-transparent brown */
+            color: rgba(225, 181, 124, 0.77); /* Light brown text */
+            border: 2px solid #FFF8DC; /* Cream border */
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            width: 80%;
+            max-width: 600px;
+            
+            /* Ensure it stays centered */
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        #pricelistbtn{
+           background: fixed;
+            padding: 10px;
+            border-color: rgba(225, 181, 124, 0.77);
+            border-radius: 10px;
+            width: 100px;
+        }
+
+        #pricelistbtn:hover{
+            background-color: rgba(225, 181, 124, 0.77);
+            color: rgb(57, 26, 4);
+        }
+
+
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">
+            <span>Nail</span>Tech
+        </div>
+        
+        <div class="menu-btn">☰</div>
+        
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Gallery</a>
+            <a href="#">Contact us</a>
+            <a href="#">Price list</a>
+            <a href="#">About</a>
+            <a href="book.html" class="book-btn">Book Now</a>
+        </div>
+    </nav>
+
+    <div class="wel">
+        <h1>Welcome to</h1>
+        <pre >Where luxury meets creativity in every brushstroke.<br> Please do click the button to view price list and get started on your journey
+        </pre>
+        <button id="pricelistbtn">price list</button>
+    </div>
+
+    <section>
+                    
+    </section>
+    
+    <script>
+        // Simple mobile menu toggle
+        const menuBtn = document.querySelector('.menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
